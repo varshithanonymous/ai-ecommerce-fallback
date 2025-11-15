@@ -1,0 +1,3 @@
+import React from 'react'; import { Link } from 'react-router-dom';
+const sample = [{id:1,name:'Sneakers',price:49.99},{id:2,name:'T-Shirt',price:19.99},{id:3,name:'Watch',price:79.99}];
+export default function Products(){ return (<div><h2>Products</h2><div style={{display:'flex',gap:12,flexWrap:'wrap'}}>{sample.map(p=> (<div key={p.id} style={{padding:12,background:'#fff',borderRadius:8,width:180}}><h4>{p.name}</h4><p>${p.price}</p><Link to={'/product/'+p.id}>Details</Link></div>))}</div></div>)}

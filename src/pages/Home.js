@@ -1,0 +1,2 @@
+import React from 'react'; import { Link } from 'react-router-dom';
+export default function Home(){ return (<div><h2>Welcome to Shoply</h2><p>Featured products</p><div style={{display:'flex',gap:12,flexWrap:'wrap'}}><Link to='/products' style={{padding:12,background:'#fff',borderRadius:8,boxShadow:'0 6px 18px rgba(0,0,0,0.06)'}}>View products</Link></div></div>)}

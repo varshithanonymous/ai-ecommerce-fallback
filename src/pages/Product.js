@@ -1,0 +1,2 @@
+import React from 'react'; import { useParams, Link } from 'react-router-dom';
+export default function Product(){ const {id}=useParams(); return (<div><h2>Product {id}</h2><p>Product details for {id}</p><button style={{padding:'8px 12px'}}>Add to cart</button><div style={{marginTop:12}}><Link to='/products'>Back</Link></div></div>)}
